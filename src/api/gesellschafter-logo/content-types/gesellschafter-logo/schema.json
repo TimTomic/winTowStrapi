@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "gesellschafter_logos",
+  "info": {
+    "singularName": "gesellschafter-logo",
+    "pluralName": "gesellschafter-logos",
+    "displayName": "Gesellschafter-logo"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Name": {
+      "type": "string"
+    },
+    "bw_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "color_logo": {
+      "type": "media",
+      "multiple": false,
+      "allowedTypes": [
+        "images",
+        "files",
+        "videos",
+        "audios"
+      ]
+    },
+    "link": {
+      "type": "string"
+    }
+  }
+}
